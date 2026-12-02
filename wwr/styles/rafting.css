@@ -135,3 +135,29 @@ footer {
     width: 30px;
     height: 30px;
 }
+
+/* --- New rules for Contact Page --- */
+
+.contact-form label,
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.map-container {
+    margin-bottom: 20px;
+}
+
+.employees figure {
+    display: inline-block;
+    margin: 10px;
+    text-align: center;
+}
+
+.employees img {
+    width: 150px;
+    height: 150px;
+}
