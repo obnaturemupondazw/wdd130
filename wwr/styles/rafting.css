@@ -138,6 +138,12 @@ footer {
 
 /* --- New rules for Contact Page --- */
 
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
 .contact-form label,
 .contact-form input[type="text"],
 .contact-form input[type="email"],
