@@ -56,14 +56,20 @@ nav a {
     background-color: #ffffff;
 }
 
-/* Combined Hero & About styles */
+/* --- Hero Section (About & Home) --- */
 .hero {
     position: relative;
+    width: 100%;
+    height: 300px;
+    /* Fixes the massive hero image */
+    overflow: hidden;
 }
 
 .hero img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
+    /* Crops the image so it doesn't stretch */
     display: block;
 }
 
@@ -92,9 +98,49 @@ nav a {
     margin-left: 15px;
 }
 
-/* Combined grid for About, Home, and Trips */
-.adventure-grid,
-.home-grid,
+/* --- About Page Grid --- */
+.adventure-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px;
+}
+
+.adventure-grid figure {
+    flex: 1;
+    margin: 0;
+    text-align: center;
+}
+
+.adventure-grid img {
+    width: 100%;
+    max-width: 130px;
+    height: auto;
+}
+
+.adventure-grid figcaption {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* --- Home Page Grid --- */
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.home-grid img {
+    width: 100%;
+    max-width: 300px;
+    /* Fixes the stretched image on Home */
+    height: auto;
+    border: 2px solid var(--primary-color);
+}
+
+/* --- Trips Page Grid --- */
 .trips-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -103,13 +149,6 @@ nav a {
     text-align: center;
 }
 
-.adventure-grid figure {
-    margin: 0;
-}
-
-/* Combined image styles for all pages */
-.adventure-grid img,
-.home-grid img,
 .trips-grid img {
     width: 100%;
     max-width: 300px;
@@ -117,14 +156,16 @@ nav a {
     border: 2px solid var(--primary-color);
 }
 
-.adventure-grid figcaption {
-    font-size: 13px;
-    margin-top: 5px;
+/* --- Contact Page --- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
 }
 
-/* Contact Page */
 .contact-form label,
-.contact-form input,
+.contact-form input[type="text"],
+.contact-form input[type="email"],
 .contact-form textarea {
     display: block;
     width: 100%;
@@ -138,13 +179,22 @@ nav a {
 .employees figure {
     display: inline-block;
     margin: 10px;
+    text-align: center;
 }
 
-/* Newsletter & CTA Buttons (Combined) */
+.employees img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    /* Keeps your team photos from stretching */
+}
+
+/* --- Newsletter & CTA Buttons --- */
 .newsletter {
     background-color: var(--bg-color);
     padding: 20px;
     text-align: center;
+    margin-top: 20px;
 }
 
 .newsletter form {
@@ -159,6 +209,7 @@ nav a {
 .newsletter input {
     padding: 8px;
     width: 250px;
+    margin-top: 5px;
 }
 
 .cta {
@@ -166,7 +217,6 @@ nav a {
     margin: 20px 0;
 }
 
-/* Combined Button Styles */
 .cta a,
 .newsletter button {
     display: inline-block;
@@ -175,9 +225,10 @@ nav a {
     padding: 10px 20px;
     text-decoration: none;
     border: none;
+    cursor: pointer;
 }
 
-/* Table */
+/* --- Table --- */
 .trip-table table {
     width: 100%;
     border-collapse: collapse;
@@ -195,7 +246,7 @@ nav a {
     background-color: var(--bg-color);
 }
 
-/* Footer */
+/* --- Footer --- */
 footer {
     display: flex;
     justify-content: space-between;
