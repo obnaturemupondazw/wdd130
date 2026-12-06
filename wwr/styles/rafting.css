@@ -15,6 +15,16 @@ body {
     color: var(--accent1-color);
 }
 
+h1,
+h2,
+header,
+main,
+footer,
+.cta,
+.newsletter {
+    text-align: center;
+}
+
 header,
 main,
 footer {
@@ -26,7 +36,6 @@ h1,
 h2 {
     font-family: Georgia, serif;
     color: var(--primary-color);
-    text-align: center;
     margin: 15px 0;
 }
 
@@ -36,6 +45,7 @@ header {
     align-items: center;
     padding: 10px 20px;
     background-color: var(--bg-color);
+    text-align: left;
 }
 
 header img {
@@ -56,12 +66,11 @@ nav a {
     background-color: #ffffff;
 }
 
-/* --- Hero Section (About & Home) --- */
+/* --- Hero Section --- */
 .hero {
     position: relative;
     width: 100%;
     height: 300px;
-    /* Fixes the massive hero image */
     overflow: hidden;
 }
 
@@ -69,18 +78,16 @@ nav a {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    /* Crops the image so it doesn't stretch */
     display: block;
 }
 
 .hero h1 {
     position: absolute;
     top: 20px;
-    width: 100%;
     padding: 15px;
-    text-align: center;
     background-color: #264653cc;
     color: #ffffff;
+    margin: 0;
 }
 
 .hero article {
@@ -109,7 +116,6 @@ nav a {
 .adventure-grid figure {
     flex: 1;
     margin: 0;
-    text-align: center;
 }
 
 .adventure-grid img {
@@ -123,32 +129,16 @@ nav a {
     margin-top: 5px;
 }
 
-/* --- Home Page Grid --- */
-.home-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-    padding: 20px;
-    text-align: center;
-}
-
-.home-grid img {
-    width: 100%;
-    max-width: 300px;
-    /* Fixes the stretched image on Home */
-    height: auto;
-    border: 2px solid var(--primary-color);
-}
-
-/* --- Trips Page Grid --- */
+/* --- Combined Home & Trips Grids --- */
+.home-grid,
 .trips-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
     padding: 20px;
-    text-align: center;
 }
 
+.home-grid img,
 .trips-grid img {
     width: 100%;
     max-width: 300px;
@@ -179,41 +169,33 @@ nav a {
 .employees figure {
     display: inline-block;
     margin: 10px;
-    text-align: center;
 }
 
 .employees img {
     width: 150px;
     height: 150px;
     object-fit: cover;
-    /* Keeps your team photos from stretching */
 }
 
-/* --- Newsletter & CTA Buttons --- */
+/* --- Forms & Buttons --- */
 .newsletter {
     background-color: var(--bg-color);
     padding: 20px;
-    text-align: center;
     margin-top: 20px;
 }
 
-.newsletter form {
-    margin-top: 15px;
-}
-
-.newsletter label {
+.newsletter label,
+.newsletter input {
     display: block;
-    margin-top: 10px;
+    margin: 10px auto;
 }
 
 .newsletter input {
     padding: 8px;
     width: 250px;
-    margin-top: 5px;
 }
 
 .cta {
-    text-align: center;
     margin: 20px 0;
 }
 
@@ -239,7 +221,6 @@ nav a {
 .trip-table td {
     border: 1px solid var(--accent1-color);
     padding: 10px;
-    text-align: center;
 }
 
 .trip-table th {
@@ -253,6 +234,7 @@ footer {
     align-items: center;
     padding: 15px 20px;
     background-color: var(--bg-color);
+    text-align: left;
 }
 
 .socialmedia img {
